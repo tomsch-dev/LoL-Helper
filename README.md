@@ -4,7 +4,7 @@ Desktop League of Legends helper built with Electron, React, and TypeScript.
 
 ## Requirements
 
-- Node.js 20+
+- Node.js 22 LTS recommended, or Node.js 20.19+
 - npm 10+
 - A Riot Games developer API key from <https://developer.riotgames.com/>
 
@@ -26,6 +26,8 @@ RIOT_DEFAULT_PLATFORM=euw1
 ```
 
 For EUW, keep `RIOT_DEFAULT_REGION=europe` and `RIOT_DEFAULT_PLATFORM=euw1`.
+
+This repository was initially bootstrapped on Node 20.11.0, which can build the app, but npm warns because the current Electron/Vite packages officially target newer Node versions.
 
 ## Run
 

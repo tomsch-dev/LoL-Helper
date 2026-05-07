@@ -10,7 +10,7 @@
     "preview": "electron-vite preview"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
+    "@vitejs/plugin-react": "^4.3.4",
     "dotenv": "latest",
     "lucide-react": "latest",
     "react": "latest",
@@ -20,9 +20,9 @@
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "electron": "latest",
-    "electron-vite": "latest",
+    "electron": "^31.7.7",
+    "electron-vite": "^2.3.0",
     "typescript": "latest",
-    "vite": "latest"
+    "vite": "^5.4.21"
   }
 }
